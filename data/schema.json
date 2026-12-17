@@ -1,0 +1,86 @@
+{
+  "repo": "india-marriage-trends-survey",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "marriage_data_india.parquet",
+      "rows": 10000,
+      "bytes": 50672,
+      "columns": [
+        {
+          "column": "ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Marriage_Type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Age_at_Marriage",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Gender",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Education_Level",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Caste_Match",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Religion",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Parental_Approval",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Urban_Rural",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Dowry_Exchanged",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Marital_Satisfaction",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Divorce_Status",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Children_Count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Income_Level",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Years_Since_Marriage",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Spouse_Working",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Inter-Caste",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Inter-Religion",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
